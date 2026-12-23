@@ -1,0 +1,9 @@
+﻿*.bak
+*.mdf
+*.ldf
+*.ndf
+php/config/db.local.php
+.env
+~$*.docx
+Thumbs.db
+.DS_Store
