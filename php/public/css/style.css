@@ -1,0 +1,438 @@
+/* ==================== 1. MÀU SẮC CHỦ ĐẠO ==================== */
+
+:root {
+  --shop-primary: #0d6efd;
+  --shop-dark: #111827;
+  --shop-background: #f4f6f9;
+  --shop-text: #212529;
+  --shop-border: #e2e8f0;
+  --shop-radius: 10px;
+
+  --bs-dark-rgb: 17, 24, 39;
+  --bs-light-rgb: 244, 246, 249;
+}
+
+/* ==================== 2. THIẾT LẬP CHUNG ==================== */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--shop-text);
+  background-color: var(--shop-background);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+/* ==================== 3. THANH ĐIỀU HƯỚNG ==================== */
+
+.navbar {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.navbar-brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.navbar .nav-link {
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link:focus-visible {
+  background-color: rgba(255, 255, 255, 0.12);
+}
+
+.navbar .nav-link.active {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* ==================== 4. CARD ==================== */
+
+.card {
+  border: 1px solid var(--shop-border);
+  border-radius: var(--shop-radius);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.card-header {
+  font-weight: 600;
+  padding: 14px 20px;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+/* ==================== 5. NÚT BẤM ==================== */
+
+.btn {
+  border-radius: 6px;
+  font-weight: 500;
+  transition:
+    background-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.btn:not(:disabled):hover {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+}
+
+/* ==================== 6. BIỂU MẪU ==================== */
+
+.form-label {
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.form-control,
+.form-select {
+  border-color: #d1d5db;
+  border-radius: 6px;
+  padding: 9px 12px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--shop-primary);
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.12);
+}
+
+.form-control[readonly] {
+  background-color: #f1f3f5;
+  color: #6c757d;
+}
+
+textarea.form-control {
+  resize: vertical;
+}
+
+/* ==================== 7. DANH SÁCH SẢN PHẨM ==================== */
+
+/* Sử dụng class product-card cho card sản phẩm. */
+.product-card {
+  height: 100%;
+  transition:
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card .card-img-top {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background-color: #f8f9fa;
+  padding: 12px;
+}
+
+.product-name {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--shop-dark);
+}
+
+.product-price {
+  font-size: 19px;
+  font-weight: 700;
+  color: #dc3545;
+}
+
+.product-image {
+  width: 100%;
+  max-height: 450px;
+  object-fit: contain;
+}
+
+/* ==================== 8. BẢNG DỮ LIỆU ==================== */
+
+.table {
+  margin-bottom: 0;
+}
+
+.table th,
+.table td {
+  padding: 12px;
+  vertical-align: middle;
+}
+
+.table thead th {
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.table-responsive {
+  border-radius: 6px;
+}
+
+.table-hover tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+/* ==================== 9. MENU QUẢN TRỊ ==================== */
+
+aside .list-group-item {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin-bottom: 4px;
+  color: #374151;
+  transition: background-color 0.2s ease;
+}
+
+aside .list-group-item:hover {
+  background-color: #e9f2ff;
+  color: var(--shop-primary);
+}
+
+aside .list-group-item.active {
+  background-color: var(--shop-primary);
+  color: #ffffff;
+}
+
+/* ==================== 10. DASHBOARD VÀ KPI ==================== */
+
+/* Class bổ sung dành cho các thẻ thống kê. */
+.kpi-card {
+  height: 100%;
+  border-left: 4px solid var(--shop-primary);
+}
+
+.kpi-title {
+  font-size: 14px;
+  color: #6c757d;
+  font-weight: 500;
+}
+
+.kpi-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--shop-dark);
+  margin-bottom: 0;
+}
+
+/* ==================== 11. THÔNG BÁO VÀ TRẠNG THÁI ==================== */
+
+.alert {
+  border-radius: 8px;
+}
+
+.badge {
+  padding: 7px 10px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+/* ==================== 12. FOOTER ==================== */
+
+footer {
+  font-size: 14px;
+  border-top: 1px solid var(--shop-border);
+}
+
+footer a {
+  color: inherit;
+}
+
+footer a:hover {
+  color: var(--shop-primary);
+}
+
+/* ==================== 13. GIAO DIỆN RESPONSIVE ==================== */
+
+/* Máy tính bảng và điện thoại. */
+@media (max-width: 767.98px) {
+  body {
+    font-size: 14px;
+  }
+
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+
+  .card-body {
+    padding: 16px;
+  }
+
+  .card-header {
+    padding: 12px 16px;
+  }
+
+  .product-card .card-img-top {
+    height: 180px;
+  }
+
+  .product-price {
+    font-size: 17px;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px;
+  }
+
+  .kpi-value {
+    font-size: 22px;
+  }
+}
+
+/* Điện thoại màn hình nhỏ. */
+@media (max-width: 575.98px) {
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .product-card .card-img-top {
+    height: 160px;
+  }
+
+  .card-body {
+    padding: 14px;
+  }
+}
+
+/* Giảm hiệu ứng chuyển động nếu người dùng yêu cầu. */
+@media (prefers-reduced-motion: reduce) {
+  .product-card,
+  .btn,
+  .nav-link,
+  .list-group-item {
+    transition: none;
+  }
+
+  .product-card:hover {
+    transform: none;
+  }
+}
+
+/* ==================== 14. TRANG CHỦ ==================== */
+
+.home-banner {
+  background: linear-gradient(120deg, #111827, #0f766e);
+  color: #ffffff;
+  min-height: 260px;
+  display: flex;
+  align-items: center;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 140px;
+  padding: 16px;
+  background-color: #f8f9fa;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  color: #212529;
+  text-align: center;
+  transition: 0.2s ease;
+}
+
+.category-card:hover {
+  background-color: #e9f2ff;
+  border-color: #0d6efd;
+  color: #0d6efd;
+  transform: translateY(-3px);
+}
+
+.category-icon {
+  font-size: 42px;
+}
+
+.product-placeholder {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f1f3f5;
+  color: #6c757d;
+  border-radius: 10px 10px 0 0;
+}
+
+.product-card .card-img-top {
+  height: 180px;
+  object-fit: contain;
+}
+
+.product-name {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 44px;
+}
+
+@media (max-width: 767.98px) {
+  .home-banner {
+    min-height: 220px;
+  }
+
+  .category-card {
+    min-height: 110px;
+  }
+
+  .category-icon {
+    font-size: 32px;
+  }
+
+  .product-placeholder,
+  .product-card .card-img-top {
+    height: 150px;
+  }
+}
+
+/* 15. Ảnh chi tiết, thông báo AJAX và lọc tự động. */
+.detail-gallery-image {
+  height: clamp(240px, 45vw, 480px);
+  object-fit: contain;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+.gallery-thumbnail {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+}
+.detail-placeholder {
+  height: 300px;
+}
+.shop-notice {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  max-width: min(420px, calc(100% - 32px));
+  z-index: 2000;
+}
+.live-filter-status:empty {
+  display: none;
+}
+.live-ready button[type="submit"] {
+  display: none;
+}

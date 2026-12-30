@@ -1,9 +1,27 @@
-﻿*.bak
-*.mdf
-*.ldf
-*.ndf
-php/config/db.local.php
+# Cấu hình riêng trên mỗi máy
+/php/app/config/config.php
+/php/config/db.local.php
 .env
-~$*.docx
-Thumbs.db
+.env.*
+!.env.example
+/sql/*.local.sql
+
+# Thư viện, nhật ký và bộ nhớ đệm
+/php/vendor/
+/php/storage/logs/
+/php/storage/cache/
+/php/storage/sessions/
+/php/public/uploads/products/
+*.log
+
+# Bản sao lưu SQL Server
+*.bak
+*.mdf
+*.ndf
+*.ldf
+
+# Công cụ lập trình và hệ điều hành
+.vscode/
+.idea/
 .DS_Store
+Thumbs.db
