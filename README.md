@@ -1,7 +1,5 @@
 # SportShop Online
 
-Bài tập lớn môn Hệ quản trị cơ sở dữ liệu và Công nghệ Web của nhóm 7, lớp 66KTPM2, Trường Đại học Thủy lợi.
-
 Website quản lý bán đồ thể thao theo màu sắc và kích cỡ. Nhóm sử dụng PHP theo mô hình MVC có tầng Service, Bootstrap, JavaScript và SQL Server.
 
 ## Chức năng
