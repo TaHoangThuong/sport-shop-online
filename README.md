@@ -88,7 +88,3 @@ Kiểm tra mã nhân viên xử lý đơn trực tuyến từ kết quả tệp 
 Cấu hình Apache để đường dẫn `/sport-shop-online/` trỏ đến `php/public/`. Chỉ công khai thư mục public. Khởi động Apache và mở http://localhost/sport-shop-online/.
 
 Thử tìm sản phẩm khi chưa đăng nhập, đặt hàng bằng Member, xử lý đơn bằng Sales, nhập hàng bằng Warehouse và xem nhật ký bằng Admin.
-
-## Trước khi commit
-
-Không đưa config.php, các tệp *.local.sql, mật khẩu, bản sao cơ sở dữ liệu hoặc ảnh chứa thông tin đăng nhập lên GitHub. Kiểm tra bằng `git status --short` và `git diff --cached --name-only`. Nếu thông tin đăng nhập từng bị công khai, hãy đổi mật khẩu bị lộ.
