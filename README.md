@@ -31,10 +31,6 @@ AUTH là kết nối kỹ thuật phục vụ xác thực và đăng ký. Websit
 - SQL Server cho phép SQL Login, cơ sở dữ liệu có mức tương thích từ 130 để sử dụng OPENJSON.
 - SQL Server Management Studio (SSMS) và PowerShell.
 
-## Nếu máy đã chạy được website
-
-Giữ nguyên `php/app/config/config.php` và cơ sở dữ liệu hiện tại. Không chạy lại bộ cài chỉ để cập nhật GitHub. Khi chuyển sang thư mục dự án mới trên cùng máy, sao chép riêng cấu hình đang hoạt động sang đúng đường dẫn.
-
 ## Cài mới trên máy cá nhân
 
 ### 1. Tạo các bản cục bộ
