@@ -1,7 +1,5 @@
 # SportShop Online
 
-Bài tập lớn môn Hệ quản trị cơ sở dữ liệu và Công nghệ Web của nhóm 7, lớp 66KTPM2, Trường Đại học Thủy lợi.
-
 Website quản lý bán đồ thể thao theo màu sắc và kích cỡ. Nhóm sử dụng PHP theo mô hình MVC có tầng Service, Bootstrap, JavaScript và SQL Server.
 
 ## Chức năng
@@ -30,10 +28,6 @@ AUTH là kết nối kỹ thuật phục vụ xác thực và đăng ký. Websit
 - Apache và PHP 8.3 trên XAMPP, có trình điều khiển PDO_SQLSRV và ODBC cho SQL Server.
 - SQL Server cho phép SQL Login, cơ sở dữ liệu có mức tương thích từ 130 để sử dụng OPENJSON.
 - SQL Server Management Studio (SSMS) và PowerShell.
-
-## Nếu máy đã chạy được website
-
-Giữ nguyên `php/app/config/config.php` và cơ sở dữ liệu hiện tại. Không chạy lại bộ cài chỉ để cập nhật GitHub. Khi chuyển sang thư mục dự án mới trên cùng máy, sao chép riêng cấu hình đang hoạt động sang đúng đường dẫn.
 
 ## Cài mới trên máy cá nhân
 
@@ -92,7 +86,3 @@ Kiểm tra mã nhân viên xử lý đơn trực tuyến từ kết quả tệp 
 Cấu hình Apache để đường dẫn `/sport-shop-online/` trỏ đến `php/public/`. Chỉ công khai thư mục public. Khởi động Apache và mở http://localhost/sport-shop-online/.
 
 Thử tìm sản phẩm khi chưa đăng nhập, đặt hàng bằng Member, xử lý đơn bằng Sales, nhập hàng bằng Warehouse và xem nhật ký bằng Admin.
-
-## Trước khi commit
-
-Không đưa config.php, các tệp *.local.sql, mật khẩu, bản sao cơ sở dữ liệu hoặc ảnh chứa thông tin đăng nhập lên GitHub. Kiểm tra bằng `git status --short` và `git diff --cached --name-only`. Nếu thông tin đăng nhập từng bị công khai, hãy đổi mật khẩu bị lộ.
