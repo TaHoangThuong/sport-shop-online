@@ -331,39 +331,199 @@ footer a:hover {
 
 /* ==================== 14. TRANG CHỦ ==================== */
 
-.home-banner {
-  background: linear-gradient(120deg, #111827, #0f766e);
-  color: #ffffff;
-  min-height: 260px;
+/* Chỉ áp dụng cho banner và danh mục của trang chủ. */
+.ss-home {
+  container-type: inline-size;
+  margin-bottom: 24px;
+  font-family: "Segoe UI", system-ui, Arial, sans-serif;
+}
+.ss-home h1,
+.ss-home h2,
+.ss-home p,
+.ss-home a,
+.ss-home span {
+  font-family: inherit;
+  font-synthesis: none;
+}
+.ss-home *,
+.ss-home *::before,
+.ss-home *::after {
+  box-sizing: border-box;
+}
+.ss-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
   display: flex;
   align-items: center;
+  min-height: 270px;
+  min-height: clamp(220px, 30cqw, 400px);
+  padding: 3.6% 4%;
+  border-radius: 15px;
+  background:
+    radial-gradient(ellipse at 99% 55%, #00cbbb 0%, transparent 57%),
+    linear-gradient(110deg, #041333 3%, #05244a 51%, #008c91);
 }
-
-.category-card {
+.ss-hero-copy {
+  width: 58%;
+  z-index: 1;
+}
+.ss-hero h1 {
+  margin: 0 0 4%;
+  font-size: 3.5vw;
+  font-size: 3.65cqw;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: normal;
+  color: white;
+}
+.ss-hero h1 span {
+  display: block;
+  color: #55f4d5;
+}
+.ss-hero p {
+  margin: 0 0 5%;
+  font-size: 17px;
+  font-size: clamp(14px, 1.82cqw, 22px);
+  line-height: 1.55;
+  color: #edf6ff;
+}
+.ss-hero .ss-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.85em;
+  padding: 0.85em 1.55em;
+  background: white;
+  color: #071e3d;
+  text-decoration: none;
+  border-radius: 0.55em;
+  font-size: 18px;
+  font-size: clamp(14px, 1.8cqw, 22px);
+  line-height: 1.35;
+  font-weight: 700;
+}
+.ss-cta svg {
+  width: 1.2em;
+  height: 1.2em;
+}
+.ss-hero .ss-cta:hover,
+.ss-hero .ss-cta:focus-visible {
+  background: #55f4d5;
+}
+.ss-hero-art {
+  position: absolute;
+  inset: 3% 0 3% auto;
+  width: 45%;
+  background: url("../images/banner-sport.png") no-repeat center / contain;
+  pointer-events: none;
+}
+.ss-group {
+  margin-top: 22px;
+  padding: 18px;
+  background: #fff;
+  border: 1px solid #e6ebf0;
+  border-radius: 12px;
+}
+.ss-group h2 {
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0 0 16px;
+  color: #142539;
+}
+.ss-squares {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 120px));
+  gap: 8px;
+  justify-content: space-between;
+}
+.ss-squares .ss-tile {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  min-width: 0;
+  min-height: 0;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  min-height: 140px;
-  padding: 16px;
-  background-color: #f8f9fa;
-  border: 1px solid #e2e8f0;
+  gap: 5px;
+  padding: 4px;
   border-radius: 10px;
-  color: #212529;
+  border: 1px solid #e3eaf0;
+  background: #f8fafc;
+  color: #172f46;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none;
   text-align: center;
-  transition: 0.2s ease;
 }
-
-.category-card:hover {
-  background-color: #e9f2ff;
-  border-color: #0d6efd;
-  color: #0d6efd;
-  transform: translateY(-3px);
+.ss-tile svg {
+  width: 28px;
+  height: 28px;
+  flex: none;
 }
-
-.category-icon {
-  font-size: 42px;
+.ss-tile span {
+  display: grid;
+  align-items: center;
+  min-height: 2.5em;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.ss-squares .ss-tile:hover,
+.ss-squares .ss-tile:focus-visible {
+  color: #006b62;
+  border-color: #54bfae;
+  background: #edfbf7;
+}
+@container (max-width: 930px) {
+  .ss-squares {
+    grid-template-columns: repeat(auto-fit, minmax(96px, 1fr));
+  }
+  .ss-squares .ss-tile {
+    max-width: 112px;
+    justify-self: center;
+  }
+}
+@container (max-width: 540px) {
+  .ss-hero {
+    min-height: 180px;
+    padding: 17px 3.5%;
+  }
+  .ss-hero-copy {
+    width: 62%;
+  }
+  .ss-hero-art {
+    width: 41%;
+  }
+  .ss-hero h1 {
+    font-size: 3.95cqw;
+  }
+  .ss-hero p {
+    font-size: 12px;
+    line-height: 1.35;
+  }
+  .ss-hero .ss-cta {
+    font-size: 12px;
+    padding: 0.7em 1em;
+  }
+  .ss-group {
+    padding: 12px;
+  }
+  .ss-group h2 {
+    font-size: 17px;
+  }
+  .ss-squares {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .ss-squares .ss-tile {
+    font-size: 12px;
+    gap: 4px;
+  }
+  .ss-tile svg {
+    width: 24px;
+    height: 24px;
+  }
 }
 
 .product-placeholder {
@@ -390,18 +550,6 @@ footer a:hover {
 }
 
 @media (max-width: 767.98px) {
-  .home-banner {
-    min-height: 220px;
-  }
-
-  .category-card {
-    min-height: 110px;
-  }
-
-  .category-icon {
-    font-size: 32px;
-  }
-
   .product-placeholder,
   .product-card .card-img-top {
     height: 150px;

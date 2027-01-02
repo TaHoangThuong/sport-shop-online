@@ -9,12 +9,19 @@ $layoutRole = Session::getRole();
 
 <!DOCTYPE html>
 <html lang="vi">
+
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>
-        <?= htmlspecialchars($title ?? 'SportShop Online', ENT_QUOTES, 'UTF-8') ?>
+        <?= htmlspecialchars(
+            $title ?? 'SportShop Online',
+            ENT_QUOTES,
+            'UTF-8'
+        ) ?>
     </title>
 
     <!-- Bootstrap CSS -->
@@ -22,7 +29,26 @@ $layoutRole = Session::getRole();
           rel="stylesheet">
 
     <!-- CSS dùng chung -->
-    <link rel="stylesheet" href="css/style.css">
+    <?php
+    $cssFile = __DIR__ . '/../../../public/css/style.css';
+
+    if (is_readable($cssFile)) {
+        $cssContent = file_get_contents($cssFile);
+
+        if ($cssContent !== false) {
+            $cssContent = str_replace(
+                '../images/',
+                'images/',
+                $cssContent
+            );
+
+            echo '<style>';
+            echo $cssContent;
+            echo '</style>';
+        }
+    }
+    ?>
+
 </head>
 
 <body class="d-flex flex-column min-vh-100">
